@@ -1,58 +1,144 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <meta name="description" content="Portafolio de proyectos web de Nicolle Durán.">
     <link rel="stylesheet" href="styles.css">
-    <title>Portafolio Nicolle Duran</title>
+    <title>Portafolio | Nicolle Duran</title>
 </head>
 
-<body style="background-color: blanchedalmond;">
-        <h1 align="center">Portafolio Nicolle Duran</h1>
-    <table border="1" align="center">
-        <tr align="center">
-            <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFGellk43T5GrzosCQljdqC6Mk3QTgd5K01pd1klifEgKgBxG_dh_f-RYG&s=10"
-                    alt="" width="200px" height="300px"></td>
+<body>
+    <header class="site-header">
+        <a class="brand" href="#inicio" aria-label="Portafolio de Nicolle Durán, inicio">
+            <span class="brand-mark" aria-hidden="true">ND</span>
+            <span>Nicolle Duran</span>
+        </a>
+        <nav class="site-nav" aria-label="Navegación principal">
+            <a href="#individuales">Individuales</a>
+            <a href="#grupales">Grupales</a>
+        </nav>
+    </header>
 
-            <td><img src="https://i.pinimg.com/236x/aa/b4/c2/aab4c2547fb01fcaa261b049a1b0045e.jpg" alt="" width="200px"
-                    height="300px"></td>
-            <td><img src="oaa.jpeg"
-                    alt="" width="200px" height="300px"></td>
-            <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfe6sgCEVdHfJVP70UrUy2RLSf4eqku307sww-f3lt0llZ0W47ZvhukE4&s=10"
-                    alt="" width="200px" height="300px"></td>
+    <main id="inicio">
+        <section class="intro" aria-labelledby="page-title">
+            <div class="intro-content">
+                <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> PORTAFOLIO DE PROYECTOS</p>
+                <h1 id="page-title">Ideas que toman<br><span>forma en la web.</span></h1>
+                <p class="intro-copy">Una selección de proyectos y ejercicios realizados durante mi proceso de aprendizaje.</p>
+                <a class="intro-link" href="#proyectos">Explorar proyectos <span aria-hidden="true">↓</span></a>
+            </div>
+            <aside class="portrait-card" aria-label="Espacio para agregar una imagen personal">
+                <div class="portrait-frame">
+                    <span class="portrait-orbit" aria-hidden="true"></span>
+                    <span class="portrait-head" aria-hidden="true"></span>
+                    <span class="portrait-shoulders" aria-hidden="true"></span>
+                    <span class="portrait-placeholder"><img src="./yo.jpg" alt="foto personal"></span>
+                </div>
+                <p class="portrait-caption">Foto</p>
+            </aside>
+        </section>
 
-        </tr>
-        <tr align="center">
-            <td><button type="button" onclick="window.open('https://balamsaram.github.io/s1d2/')">Rueda libre dañado</button><button type="button" onclick="window.open('https://balamsaram.github.io/rueda-libre/')">Rueda libre nuevo :c</button></td>
-            <td><button type="button" onclick="window.open('https://balamsaram.github.io/conferens/')">Web conferencistas</button></td>
-            <td>
-               <button type="button" onclick="window.open('https://balamsaram.github.io/hoja_d_vida/')">Hoja de Vida</button>
-            </td>
-            <td><button type="button" onclick="window.open('https://balamsaram.github.io/semana1/')">Tarea día 1</button></td>
-        </tr>
-        <tr align="center">
-            <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThmuPV4bM4D9p3Tw9CiRk2OWBfQeLLufSzLqH-fVgkNpcA1lhIWH_Q1he-&s=10"
-                    alt="" widht="200px" height="300px"></td>
-            <td><img src="https://tvazteca.brightspotcdn.com/2a/32/1199875c4f87afc979322f4f412a/la-mirada-de-los-perritos-es-irresistible.jpg"
-                    alt="" width="200px" height="300px"></td>
-            <td><img src="https://i.pinimg.com/736x/cc/92/22/cc922231e7ea0c7b50217722d9fab5d3.jpg" alt="" width="200px"
-                    height="300px"></td>
-            <td><img src="https://preview.redd.it/incredibly-cute-doggies-v0-sj1aed82rhgb1.jpg?width=640&crop=smart&auto=webp&s=63b6d058ef47d5cb844e352314e877db8b5699be"
-                    alt="" width="200px" height="300px"></td>
+        <section class="projects-section" id="proyectos" aria-labelledby="individuales">
+            <div class="section-heading">
+                <div>
+                    <p class="section-kicker">01 / DESARROLLO PERSONAL</p>
+                    <h2 id="individuales">Proyectos individuales</h2>
+                </div>
+                <p class="section-note">Trabajos desarrollados de manera individual.</p>
+            </div>
 
-        </tr>
-        <tr align="center">
-            <td><button type="button" onclick="window.open('https://juanmedina03-web.github.io/Plataforma-Eventos-Nebula/')">Eventos Nebula</button></td> 
-            <td><button type="button" onclick="window.open('https://balamsaram.github.io/Entregas-algoritmia/')">Entregas algoritmia</button></td>
-            <td><button type="button" onclick="window.open('https://balamsaram.github.io/KFC/')">KFC</button></td>
-            <td><button>Boton ultimo
+            <div class="project-grid">
+                <article class="project-card card-lilac">
+                    <div class="card-topline"><span class="project-index">01</span><span class="project-type">Individual</span></div>
+                    <div class="project-symbol" aria-hidden="true">RL</div>
+                    <h3>Rueda libre <span class="project-detail">· dañado</span></h3>
+                    <a class="project-link" href="https://balamsaram.github.io/s1d2/" target="_blank" rel="noopener noreferrer" aria-label="Ver Rueda libre dañado, abre en una pestaña nueva">Ver proyecto <span aria-hidden="true">↗</span></a>
+                </article>
 
-            </button></td>
-        </tr>
+                <article class="project-card card-peach">
+                    <div class="card-topline"><span class="project-index">02</span><span class="project-type">Individual</span></div>
+                    <div class="project-symbol" aria-hidden="true">RL</div>
+                    <h3>Rueda libre <span class="project-detail">· nuevo</span></h3>
+                    <a class="project-link" href="https://balamsaram.github.io/rueda-libre/" target="_blank" rel="noopener noreferrer" aria-label="Ver Rueda libre nuevo, abre en una pestaña nueva">Ver proyecto <span aria-hidden="true">↗</span></a>
+                </article>
 
-    </table>
+                <article class="project-card card-blue">
+                    <div class="card-topline"><span class="project-index">03</span><span class="project-type">Individual</span></div>
+                    <div class="project-symbol" aria-hidden="true">WC</div>
+                    <h3>Web conferencistas</h3>
+                    <a class="project-link" href="https://balamsaram.github.io/conferens/" target="_blank" rel="noopener noreferrer" aria-label="Ver Web conferencistas, abre en una pestaña nueva">Ver proyecto <span aria-hidden="true">↗</span></a>
+                </article>
+
+                <article class="project-card card-yellow">
+                    <div class="card-topline"><span class="project-index">04</span><span class="project-type">Individual</span></div>
+                    <div class="project-symbol" aria-hidden="true">K</div>
+                    <h3>KFC</h3>
+                    <a class="project-link" href="https://balamsaram.github.io/KFC/" target="_blank" rel="noopener noreferrer" aria-label="Ver KFC, abre en una pestaña nueva">Ver proyecto <span aria-hidden="true">↗</span></a>
+                </article>
+
+                <article class="project-card card-mint">
+                    <div class="card-topline"><span class="project-index">05</span><span class="project-type">Individual</span></div>
+                    <div class="project-symbol" aria-hidden="true">D1</div>
+                    <h3>Tarea día 1</h3>
+                    <a class="project-link" href="https://balamsaram.github.io/semana1/" target="_blank" rel="noopener noreferrer" aria-label="Ver Tarea día 1, abre en una pestaña nueva">Ver proyecto <span aria-hidden="true">↗</span></a>
+                </article>
+
+                <article class="project-card card-pink">
+                    <div class="card-topline"><span class="project-index">06</span><span class="project-type">Individual</span></div>
+                    <div class="project-symbol" aria-hidden="true">AL</div>
+                    <h3>Entregas algoritmia</h3>
+                    <a class="project-link" href="https://balamsaram.github.io/Entregas-algoritmia/" target="_blank" rel="noopener noreferrer" aria-label="Ver Entregas algoritmia, abre en una pestaña nueva">Ver proyecto <span aria-hidden="true">↗</span></a>
+                </article>
+
+                <article class="project-card card-sand">
+                    <div class="card-topline"><span class="project-index">07</span><span class="project-type">Individual</span></div>
+                    <div class="project-symbol" aria-hidden="true">HV</div>
+                    <h3>Hoja de Vida</h3>
+                    <a class="project-link" href="https://balamsaram.github.io/hoja_d_vida/" target="_blank" rel="noopener noreferrer" aria-label="Ver Hoja de Vida, abre en una pestaña nueva">Ver proyecto <span aria-hidden="true">↗</span></a>
+                </article>
+
+                <article class="project-card card-peach">
+                    <div class="card-topline"><span class="project-index">08</span><span class="project-type">Individual</span></div>
+                    <div class="project-symbol" aria-hidden="true">DOM</div>
+                    <h3>15 DOM<span class="project-detail">· con JavaScript</span></h3>
+                    <a class="project-link" href="https://github.com/BalamSaram/15DOM.git" target="_blank" rel="noopener noreferrer" aria-label="Ver Rueda libre nuevo, abre en una pestaña nueva">Ver proyecto <span aria-hidden="true">↗</span></a>
+                </article>
+            </div>
+        </section>
+
+        <section class="projects-section group-section" aria-labelledby="grupales" id="grupales">
+            <div class="section-heading">
+                <div>
+                    <p class="section-kicker">02 / TRABAJO COLABORATIVO</p>
+                    <h2 id="grupales">Proyectos grupales</h2>
+                </div>
+                <p class="section-note">Proyectos creados en equipo.</p>
+            </div>
+
+            <div class="project-grid group-grid">
+                <article class="project-card card-lilac">
+                    <div class="card-topline"><span class="project-index">01</span><span class="project-type">Grupal</span></div>
+                    <div class="project-symbol" aria-hidden="true">EN</div>
+                    <h3>Eventos Nebula</h3>
+                    <a class="project-link" href="https://juanmedina03-web.github.io/Plataforma-Eventos-Nebula/" target="_blank" rel="noopener noreferrer" aria-label="Ver Eventos Nebula, abre en una pestaña nueva">Ver proyecto <span aria-hidden="true">↗</span></a>
+                </article>
+
+                <article class="project-card card-blue">
+                    <div class="card-topline"><span class="project-index">02</span><span class="project-type">Grupal</span></div>
+                    <div class="project-symbol" aria-hidden="true">BT</div>
+                    <h3>BiblioTech</h3>
+                    <a class="project-link" href="https://c8estelar.github.io/BiblioTech/index.html" target="_blank" rel="noopener noreferrer" aria-label="Ver BiblioTech, abre en una pestaña nueva">Ver proyecto <span aria-hidden="true">↗</span></a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <span>Portafolio de Nicolle Duran</span>
+        <a href="#inicio">Volver al inicio ↑</a>
+    </footer>
 </body>
 
 </html>
